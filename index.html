@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="eS">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulario</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&family=SN+Pro:ital,wght@1,200..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h1>Dame tus datos.</h1>
+    </header>
+    <section>
+        <div class="container">
+            <form action="#">
+                <h2>Aca tus datos:</h2>
+                <label for="apellido">Apellido: </label>
+                <input type="text" id="apellido" placeholder="Coloque su apellido" required/>
+
+                <label for="celular">Coloque su numero de telefono: </label>
+                <input type="tel" id="celular" placeholder="Sin +54 ni 9 11. 8 caracteres" pattern="[0-9]{8}" required/>
+
+                <label for="mail">Colocar mail: </label>
+                <input type="email" id="mail" placeholder="Tumail@algo.com" required/>
+
+                <label for="img">Una foto tuya: </label>
+                <input type="file" id="img" accept="image/*" required/>
+
+                <button type="submit">Enviar.</button>
+            </form>
+        </div>
+    </section>
+    <footer>
+        <p>El footer lo pusimos hasta abajo con el display flex, main-heigt y un margin top auto ©®℗</p>
+    </footer>
+</body>
+</html>
